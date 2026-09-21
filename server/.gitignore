@@ -1,0 +1,10 @@
+node_modules
+
+# Local environment files. May contain JUDGE0_API_KEY — never commit these.
+# The committed template is .env.example.
+.env
+.env.local
+.env.*.local
+
+# Runtime data
+*.log

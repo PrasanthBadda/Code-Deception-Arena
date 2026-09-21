@@ -1,0 +1,27 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "node --test",
+    "check:connectivity": "node scripts/connectivity-check.js",
+    "judge:health": "node scripts/judge-health.js",
+    "judge:verify-bank": "node scripts/verify-problem-testcases.js",
+    "judge:acceptance": "node scripts/acceptance-judge.js",
+    "judge:acceptance:socket": "node scripts/acceptance-socket.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "socket.io": "^4.8.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
