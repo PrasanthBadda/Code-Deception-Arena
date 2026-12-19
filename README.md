@@ -61,8 +61,8 @@ The application uses a client-server architecture:
 ### Clone the Repository
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
-cd <YOUR_PROJECT_DIRECTORY>
+git clone <https://github.com/PrasanthBadda/Code-Deception-Arena>
+cd <PrasanthBadda/Code-Deception-Arena>
 ```
 
 ### Installation and Execution
